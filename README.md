@@ -64,10 +64,12 @@ $0.23, empaque $0.50).
 
 
 ### Esquemático
-![Esquemático](images/Esquema.PNG)
+![Esquemático]<img width="564" height="395" alt="Esquema" src="https://github.com/user-attachments/assets/f34b55a7-c120-41b4-9b79-c1ea859430e3" />
+
 
 ### PCB
-![PCB](images/PSB.PNG)
+![PCB]<img width="613" height="398" alt="3D" src="https://github.com/user-attachments/assets/bc60279f-0f5d-4d02-abe6-204811d207d7" />
+
 
 ### Vista 3D
-![Vista 3D](images/3D.PNG)
+![Vista 3D]<img width="576" height="357" alt="PSB" src="https://github.com/user-attachments/assets/c0b20533-cd65-4b5b-9cd3-2d1a14e2d81d" />
